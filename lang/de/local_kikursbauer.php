@@ -46,6 +46,7 @@ $string['owncategoryonly'] = 'Nur eigener Kursbereich';
 $string['owncategoryonly_desc'] = 'Änderungen sind nur in Kursen erlaubt, die in einem Kursbereich liegen, in dem die Lehrkraft Kurse anlegen darf (z. B. „Schuljahr 26/27 › eigener Name“). Kurse von Kolleg/innen, in denen die Lehrkraft als Trainer/in eingeschrieben ist, bleiben für den Assistenten dann gesperrt.';
 $string['pluginname'] = 'KI-Kursbauer';
 $string['privacy:metadata'] = 'Das Plugin KI-Kursbauer speichert keine personenbezogenen Daten.';
+$string['qtypenotinstalled'] = 'Fragetyp auf dieser Website nicht installiert: {$a}. Es wurde nichts importiert.';
 $string['quizhasattempts'] = 'In diesem Test gibt es bereits Versuche von Teilnehmenden. Fragen und Bewertungseinstellungen lassen sich über den Dienst nicht mehr ändern.';
 $string['status'] = 'Status';
 $string['status_desc'] = '<ul><li>Webservices aktiviert: {$a->webservices}</li><li>Protokoll REST aktiviert: {$a->rest}</li><li>Dienst „KI-Kursbauer“ aktiviert: {$a->service}</li><li>Rolle „KI-Kursbauer“: {$a->role}</li></ul><p>Lehrkräfte erhalten Zugriff über die Systemrolle <a href="{$a->assignurl}">KI-Kursbauer</a>. Den Token holen sie sich selbst unter Profil › Einstellungen › Sicherheitsschlüssel.</p>';

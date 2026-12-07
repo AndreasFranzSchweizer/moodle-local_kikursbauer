@@ -81,14 +81,21 @@ $functions = [
     ],
     'local_kikursbauer_add_quiz_questions' => [
         'classname' => \local_kikursbauer\external\add_quiz_questions::class,
-        'description' => 'Imports questions written in GIFT format into the question bank of a quiz and adds them '
-            . 'to the quiz (in the given order, paged according to the quiz setting "questionsperpage"). Refused if '
-            . 'students already attempted the quiz. '
+        'description' => 'Imports questions written in GIFT format (default) or Moodle XML into the question bank of a '
+            . 'quiz and adds them to the quiz (in the given order, paged according to the quiz setting '
+            . '"questionsperpage"). Refused if students already attempted the quiz. '
             . 'Supported: multiple choice {=right ~wrong ~wrong}, multiple answers {~%50%a ~%50%b ~%-100%c}, '
             . 'true/false {T} / {F}, short answer {=3/4 =0,75}, numerical {#0.75:0.01}, matching {=a -> 1 =b -> 2}, '
             . 'essay {}. Separate questions with a blank line, name them with ::Name::, add feedback with #. '
             . 'Characters ~ = # { } : must be escaped with a backslash inside texts. '
-            . 'Use [html] after the name for HTML question text. Recalculates the quiz total afterwards.',
+            . 'Use [html] after the name for HTML question text; maxmark sets the points of every question. '
+            . 'format "xml": the parameter gift holds Moodle XML (<quiz><question type="...">…</quiz>) instead, e.g. '
+            . 'essay with <graderinfo> (grader information) and <responsetemplate>, multichoice, truefalse, shortanswer, '
+            . 'numerical, matching, cloze, and question types of installed plugins. The points come from <defaultgrade> '
+            . 'of each question, maxmark is ignored; category entries are ignored, the questions go into the question '
+            . 'bank of the quiz. Images can be embedded as <file name="x.png" encoding="base64"> with '
+            . '@@PLUGINFILE@@/x.png in the text. Refused before anything is written if the XML is not well-formed or '
+            . 'contains a question type that is not installed. Recalculates the quiz total afterwards.',
         'type' => 'write',
         'capabilities' => 'mod/quiz:manage, moodle/question:add',
     ],
