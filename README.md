@@ -88,7 +88,7 @@ Sicherheitsschlüssel*, Dienst „KI-Kursbauer“.
 
 | Funktion | Zweck |
 |---|---|
-| `local_kikursbauer_create_course` | Kurs im eigenen Kursbereich anlegen |
+| `local_kikursbauer_create_course` | Kurs im eigenen Kursbereich anlegen; der Ersteller wird als Lehrkraft eingeschrieben (auch Admins) |
 | `local_kikursbauer_update_sections` | Abschnitte anlegen, benennen, beschreiben |
 | `local_kikursbauer_add_module` | Aktivität anlegen |
 | `local_kikursbauer_update_module` | Aktivität ändern (feste Liste erlaubter Felder) |

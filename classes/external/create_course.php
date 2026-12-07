@@ -22,10 +22,10 @@ use core_external\external_single_structure;
 use core_external\external_value;
 
 /**
- * Creates a hidden course in a category and enrols the creator like course/edit.php does.
+ * Creates a hidden course in a category and enrols the creator as teacher (role creatornewroleid).
  *
  * core_course_create_courses does not enrol the creator, so a teacher with the role "course creator" could not edit
- * the new course afterwards.
+ * the new course afterwards. Site administrators are enrolled as well, so the course appears under "my courses".
  *
  * @package    local_kikursbauer
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -106,10 +106,11 @@ class create_course extends external_api {
             'startdate' => usergetmidnight(time()),
         ]);
 
-        // Enrol the creator with the default role for course creators (as course/edit.php does).
+        // Enrol the creator with the default role for course creators (manual enrolment, as course/edit.php does).
+        // Unlike course/edit.php this also enrols site administrators: tools that list "my courses"
+        // (enrol_get_my_courses(), e.g. grading assistants) would otherwise not see the new course.
         $context = \context_course::instance($course->id);
-        if (!empty($CFG->creatornewroleid) && !is_viewing($context, null, 'moodle/role:assign')
-                && !is_enrolled($context, null, 'moodle/role:assign')) {
+        if (!empty($CFG->creatornewroleid) && !is_enrolled($context, $USER->id, '', true)) {
             enrol_try_internal_enrol($course->id, $USER->id, $CFG->creatornewroleid);
         }
 
