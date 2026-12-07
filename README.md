@@ -88,12 +88,12 @@ Sicherheitsschlüssel*, Dienst „KI-Kursbauer“.
 
 | Funktion | Zweck |
 |---|---|
-| `local_kikursbauer_create_course` | Kurs im eigenen Kursbereich anlegen |
+| `local_kikursbauer_create_course` | Kurs im eigenen Kursbereich anlegen; der Ersteller wird als Lehrkraft eingeschrieben (auch Admins) |
 | `local_kikursbauer_update_sections` | Abschnitte anlegen, benennen, beschreiben |
 | `local_kikursbauer_add_module` | Aktivität anlegen |
 | `local_kikursbauer_update_module` | Aktivität ändern (feste Liste erlaubter Felder) |
 | `local_kikursbauer_move_module` | Aktivität verschieben |
-| `local_kikursbauer_add_quiz_questions` | Testfragen importieren (GIFT) |
+| `local_kikursbauer_add_quiz_questions` | Testfragen importieren (GIFT oder Moodle-XML mit `format: xml`) |
 | `local_kikursbauer_add_glossary_entries` | Glossareinträge anlegen |
 | `local_kikursbauer_upload_file` | Bild in Aktivität oder Abschnitt speichern, Kachelfoto (Tiles) |
 | `local_kikursbauer_site_info` | Aktivitätstypen und installierte H5P-Bibliotheken auflisten |

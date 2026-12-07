@@ -46,6 +46,7 @@ $string['owncategoryonly'] = 'Own course area only';
 $string['owncategoryonly_desc'] = 'Changes are only allowed in courses that lie in a category in which the teacher may create courses (e.g. "School year 26/27 › own name"). Courses of colleagues in which the teacher is enrolled as a teacher are then locked for the assistant.';
 $string['pluginname'] = 'KI-Kursbauer';
 $string['privacy:metadata'] = 'The KI-Kursbauer plugin does not store any personal data.';
+$string['qtypenotinstalled'] = 'Question type not installed on this site: {$a}. Nothing was imported.';
 $string['quizhasattempts'] = 'Students have already attempted this quiz. Questions and grading settings can no longer be changed through the service.';
 $string['status'] = 'Status';
 $string['status_desc'] = '<ul><li>Web services enabled: {$a->webservices}</li><li>Protocol REST enabled: {$a->rest}</li><li>Service "KI-Kursbauer" enabled: {$a->service}</li><li>Role "KI-Kursbauer": {$a->role}</li></ul><p>Teachers get access by the system role <a href="{$a->assignurl}">KI-Kursbauer</a>. They create their token themselves under Profile › Preferences › Security keys.</p>';
